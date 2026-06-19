@@ -1,0 +1,18 @@
+[
+  {
+    "id": "usr-1781854989257",
+    "name": "admin",
+    "phone": "6282221075293",
+    "email": "tcrush666@gmail.com",
+    "passwordHash": "39d6e2bdac2a942b641a70f173f6b98e:bc4ca069301bd435202bee7703106f9e3ea4a9ff056f3a04c074e747b1a1ad9901bd008eeabd86e5380777feff9f090609e2d9f89a3cfc808d16024331506763",
+    "createdAt": "2026-06-19T07:43:09.298Z"
+  },
+  {
+    "id": "usr-1781854527767",
+    "name": "Test User",
+    "phone": "6281234567890",
+    "email": "test@example.com",
+    "passwordHash": "68c43f1df7c610bb7f54b30f5fad2c33:8453e251c33139a22c9e1cb6731adb035c3c621b778a338fd9e836f9de50edc8bfc904b1cd4e576d0a0ce6538b1284b5991a789f8a9c440808f557e20aaafc4c",
+    "createdAt": "2026-06-19T07:35:27.810Z"
+  }
+]

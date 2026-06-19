@@ -1,0 +1,679 @@
+@import "tailwindcss";
+
+:root {
+  /* M26 GARAGE logo palette */
+  --brand: #f7941d;
+  --brand-dark: #e07b0a;
+  --brand-light: #fff6eb;
+  --brand-purple: #662d91;
+  --brand-purple-dark: #4a1f6b;
+  --brand-magenta: #92278f;
+  --brand-accent: #a2d033;
+
+  --background: #f3f0f9;
+  --surface: #ffffff;
+  --foreground: #18141f;
+  --muted: #6e667d;
+  --border: #ddd8e8;
+  --nav-dark: #18141f;
+
+  --brand-rgb: 247 148 29;
+  --purple-rgb: 102 45 145;
+  --magenta-rgb: 146 39 143;
+
+  --gradient-brand: linear-gradient(135deg, #f7941d 0%, #92278f 52%, #662d91 100%);
+  --gradient-brand-h: linear-gradient(90deg, #f7941d 0%, #92278f 55%, #662d91 100%);
+  --gradient-nav: linear-gradient(180deg, #18141f 0%, #2a1838 100%);
+  --gradient-surface: linear-gradient(180deg, #ffffff 0%, #faf8fd 100%);
+
+  --header-main-h: 5rem;
+  --header-category-h: 3rem;
+  --site-header-h: calc(var(--header-main-h) + var(--header-category-h));
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-light: var(--brand-light);
+  --color-brand-purple: var(--brand-purple);
+  --color-brand-purple-dark: var(--brand-purple-dark);
+  --color-brand-magenta: var(--brand-magenta);
+  --color-brand-accent: var(--brand-accent);
+  --color-nav-dark: var(--nav-dark);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+  background-image:
+    linear-gradient(rgba(var(--purple-rgb), 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--purple-rgb), 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.font-display {
+  font-family: var(--font-display), Impact, sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(var(--brand-rgb), 0.2);
+  color: var(--foreground);
+}
+
+/* Solid sticky header — no transparency bleed */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  isolation: isolate;
+  background-color: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.site-header-main {
+  height: var(--header-main-h);
+  background: var(--gradient-surface);
+  border-bottom: none;
+  box-shadow: inset 0 -3px 0 0 transparent;
+  background-image: var(--gradient-surface),
+    linear-gradient(90deg, #f7941d, #92278f, #662d91);
+  background-size: 100% calc(100% - 3px), 100% 3px;
+  background-repeat: no-repeat;
+  background-position: top, bottom;
+}
+
+.site-header-category {
+  height: var(--header-category-h);
+  background: var(--gradient-nav);
+  background-image: var(--gradient-nav),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 10px,
+      rgba(var(--brand-rgb), 0.07) 10px,
+      rgba(var(--brand-rgb), 0.07) 11px
+    );
+}
+
+/* Original: speed-line texture for sections */
+.pattern-speedlines {
+  background-image: repeating-linear-gradient(
+    -12deg,
+    transparent,
+    transparent 40px,
+    rgba(var(--purple-rgb), 0.05) 40px,
+    rgba(var(--brand-rgb), 0.06) 41px
+  );
+}
+
+/* Original: angled section divider */
+.clip-angle-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 48px), 0 100%);
+}
+
+.clip-angle-top {
+  clip-path: polygon(0 48px, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Section label with diagonal accent */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-label::before {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 1rem;
+  background: var(--gradient-brand-h);
+  transform: skewX(-12deg);
+}
+
+/* M26 brand utilities */
+.bg-gradient-brand {
+  background: var(--gradient-brand);
+  color: #fff;
+}
+
+.bg-gradient-nav {
+  background: var(--gradient-nav);
+}
+
+.hover\:bg-gradient-brand-dark:hover {
+  filter: brightness(0.92);
+}
+
+.text-gradient-brand {
+  background: var(--gradient-brand-h);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.product-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes cart-nav-in {
+  from {
+    opacity: 0;
+    transform: translateX(0.5rem) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes booking-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.cart-nav-enter {
+  animation: cart-nav-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Floating contact FAB */
+.booking-fab {
+  animation: booking-fab-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes booking-fab-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes booking-fab-contact-in {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.booking-fab-contact {
+  animation: booking-fab-contact-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+  white-space: nowrap;
+  border: 2px solid var(--foreground);
+  background: white;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  padding: 0.625rem 1rem;
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.booking-fab-contact:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.booking-fab-circle {
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.booking-fab-circle:hover {
+  transform: scale(1.05);
+}
+
+.booking-fab-ring {
+  animation: booking-pulse 2s ease infinite;
+  border-radius: 9999px;
+}
+
+@keyframes cart-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(1.25rem) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes cart-badge-pop {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.45);
+  }
+  65% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes cart-link-bump {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes cart-icon-shake {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  20% {
+    transform: rotate(-12deg);
+  }
+  40% {
+    transform: rotate(10deg);
+  }
+  60% {
+    transform: rotate(-6deg);
+  }
+  80% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes cart-check-pop {
+  0% {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes add-cart-success {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.94);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.cart-toast-enter {
+  animation: cart-toast-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cart-badge-pop {
+  animation: cart-badge-pop 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cart-link-bump {
+  animation: cart-link-bump 0.45s ease;
+}
+
+.cart-icon-shake {
+  animation: cart-icon-shake 0.5s ease;
+}
+
+.cart-check-pop {
+  animation: cart-check-pop 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.add-cart-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.add-cart-btn-success-label {
+  display: none;
+}
+
+.add-cart-btn-success {
+  animation: add-cart-success 0.45s ease;
+  border-color: var(--brand) !important;
+  background-color: var(--brand) !important;
+  color: white !important;
+}
+
+.add-cart-btn-success .add-cart-btn-label {
+  display: none;
+}
+
+.add-cart-btn-success .add-cart-btn-success-label {
+  display: inline;
+}
+
+.product-card-add-flash {
+  animation: add-cart-success 0.5s ease;
+}
+
+/* ── Racing design system ── */
+
+.racing-stripe-bar {
+  height: 4px;
+  background: var(--gradient-brand-h);
+}
+
+.pattern-racing-lines {
+  background-image: repeating-linear-gradient(
+    -16deg,
+    transparent,
+    transparent 44px,
+    rgba(var(--brand-rgb), 0.07) 44px,
+    rgba(var(--purple-rgb), 0.08) 46px
+  );
+}
+
+.pattern-racing-grid {
+  background-image:
+    linear-gradient(rgba(var(--purple-rgb), 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--purple-rgb), 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.racing-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(var(--brand-rgb), 0.45);
+  background: linear-gradient(
+    135deg,
+    rgba(var(--brand-rgb), 0.18) 0%,
+    rgba(var(--purple-rgb), 0.12) 100%
+  );
+  padding: 0.4rem 0.85rem;
+  transform: skewX(-10deg);
+}
+
+.racing-badge-inner {
+  transform: skewX(10deg);
+}
+
+.racing-live-dot {
+  animation: racing-pulse-dot 1.4s ease infinite;
+}
+
+@keyframes racing-pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(var(--brand-rgb), 0.55);
+  }
+  50% {
+    opacity: 0.75;
+    box-shadow: 0 0 10px 2px rgba(var(--magenta-rgb), 0.35);
+  }
+}
+
+.btn-racing {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 100%, 0 100%);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn-racing:hover {
+  transform: translateX(3px);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.btn-racing.bg-brand {
+  background: var(--gradient-brand);
+}
+
+.btn-racing.bg-brand:hover {
+  background: var(--gradient-brand);
+  filter: brightness(0.92);
+}
+
+.pattern-hero-speedlines {
+  background-image: repeating-linear-gradient(
+    -14deg,
+    transparent,
+    transparent 60px,
+    rgba(var(--brand-rgb), 0.35) 60px,
+    rgba(var(--purple-rgb), 0.4) 61px
+  );
+}
+
+.btn-racing-outline {
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.btn-racing-outline:hover {
+  transform: translateX(-3px);
+}
+
+.racing-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.racing-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 5px;
+  height: 100%;
+  background: var(--gradient-brand);
+}
+
+.racing-card:hover {
+  transform: translateY(-5px) skewX(-0.5deg);
+  box-shadow: 0 16px 48px rgba(var(--purple-rgb), 0.18);
+}
+
+.racing-card-featured {
+  border-color: var(--brand-purple) !important;
+  box-shadow:
+    0 0 0 1px rgba(var(--purple-rgb), 0.3),
+    0 8px 32px rgba(var(--brand-rgb), 0.12);
+}
+
+.racing-card-featured::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 12px,
+    rgba(var(--purple-rgb), 0.04) 12px,
+    rgba(var(--purple-rgb), 0.04) 13px
+  );
+}
+
+.racing-number {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  z-index: 0;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(var(--purple-rgb), 0.12);
+  pointer-events: none;
+}
+
+.section-slash::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  height: 4px;
+  margin-top: 0.75rem;
+  background: var(--gradient-brand-h);
+  transform: skewX(-12deg);
+}
+
+.nav-link-active {
+  color: #fff !important;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--brand-rgb), 0.22) 0%,
+    rgba(var(--purple-rgb), 0.18) 100%
+  );
+  box-shadow: inset 0 -3px 0 var(--brand);
+}
+
+.racing-quick-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background-color 0.22s ease;
+}
+
+.racing-quick-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--gradient-brand-h);
+  transition: width 0.3s ease;
+}
+
+.racing-quick-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand-purple) !important;
+}
+
+.racing-quick-card:hover::after {
+  width: 100%;
+}
+
+.racing-stat-block {
+  border-left: 3px solid transparent;
+  border-image: var(--gradient-brand) 1;
+  padding-left: 0.75rem;
+}
+
+.racing-img-frame {
+  border: 2px solid var(--foreground);
+  box-shadow: 8px 8px 0 rgba(var(--purple-rgb), 0.28);
+}
+
+.racing-tag {
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%);
+}
+
+/* ── Admin resi print ── */
+
+.resi-section-title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #666;
+}
+
+@media print {
+  @page {
+    size: 100mm 150mm;
+    margin: 4mm;
+  }
+
+  body {
+    background: white !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .resi-no-print {
+    display: none !important;
+  }
+
+  .resi-print-root {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .resi-label {
+    border-width: 1.5px !important;
+    page-break-inside: avoid;
+  }
+}

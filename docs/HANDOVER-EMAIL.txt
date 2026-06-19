@@ -1,0 +1,51 @@
+Subject: Handover Frontend M26 Racing Jogja → Tim Backend
+
+Halo tim Backend,
+
+Frontend marketplace + admin panel M26 Racing Jogja sudah siap untuk integrasi backend. Ringkasan handover:
+
+PROJECT
+- Nama: M26 Racing Jogja (matic-tune-jogja)
+- Stack: Next.js 16, React 19, TypeScript, Tailwind v4
+- Lokasi: [sisipkan path repo / link Git / Google Drive]
+
+YANG SUDAH DIBUAT (FRONTEND)
+1. Halaman pembeli — homepage, shop, cart, checkout, akun, tracking pesanan, return/refund, rating produk, profil, lupa password
+2. Panel admin multi-staff — dashboard, CRUD produk & gallery, kelola pesanan & pengembalian, laporan Excel (filter tanggal), settings toko, branding CMS, manajemen pegawai
+3. Autentikasi terpisah — cookie pembeli (m26_session) dan admin (m26_admin_session)
+4. 32 API routes — UI sudah terhubung; implementasi data masih JSON file di folder data/
+5. i18n Indonesia/English, responsive admin, SEO dinamis dari branding
+
+YANG PERLU DIBUAT TIM BACKEND (PRIORITAS TINGGI)
+[ ] Migrasi semua data JSON → database
+[ ] Webhook Pakasir (route belum ada) untuk auto-update status pembayaran
+[ ] Validasi & pengurangan stok saat checkout/bayar
+[ ] Integrasi ongkir real (JNE, J&T, GoSend, GrabExpress)
+[ ] Upload file ke cloud storage (produk, bukti return)
+[ ] Reset password aman via email/SMS token (saat ini reset langsung tanpa verifikasi)
+[ ] Dokumentasi API contract lengkap
+[ ] Deploy production + environment variables
+
+MASIH SIMULASI
+- Resi & tracking KiriminAja
+- Notifikasi WhatsApp (hanya link wa.me)
+- Ongkir (mock di src/lib/data/shipping.ts)
+
+CARA MENJALANKAN
+npm install
+npm run dev
+Salin .env.example ke .env.local — isi AUTH_SECRET (wajib)
+
+Akun demo admin:
+- Owner: owner@m26racing.id / M26Admin2024!
+- Staff: staff@m26racing.id / Staff2024!
+
+DOKUMEN LAMPIRAN (di folder docs/)
+- HANDOVER-BACKEND.md — dokumentasi lengkap (API list, struktur data, lifecycle order, to-do detail)
+- HANDOVER-WHATSAPP.txt — ringkasan singkat
+
+Silakan review HANDOVER-BACKEND.md terlebih dahulu. Jika ada pertanyaan tentang path API atau tipe data, lihat src/lib/types/ dan src/app/api/.
+
+Terima kasih,
+[Nama Anda]
+[Kontak — HP / email]

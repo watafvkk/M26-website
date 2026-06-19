@@ -1,0 +1,110 @@
+═══════════════════════════════════════
+CARA POSTING DI THREADS
+═══════════════════════════════════════
+
+1. Buka app Threads → tap (+)
+2. Upload 5 screenshot (carousel) dari folder ini — urutan:
+   01-homepage-hero.png
+   02-services-tuneup.png
+   03-dyno-gallery.png
+   04-build-gallery.png
+   05-shop-parts.png
+3. Paste caption di bawah (versi CAROUSEL)
+4. Post
+5. Reply ke post sendiri → paste REPLY LINK (kalau sudah deploy)
+
+Folder screenshot:
+C:\Users\TUF A15\Projects\matic-tune-jogja\preview-screenshots
+
+
+═══════════════════════════════════════
+CAPTION — VERSI CAROUSEL (1 post, 5 foto)
+═══════════════════════════════════════
+
+Baru belajar coding — dan ini project pertama yang benar-benar saya bangun sampai jadi website live 👇
+
+🏁 M26 Racing Jogja
+Website bengkel tune-up matic & racing performance di Yogyakarta.
+
+Bukan cuma landing page biasa. Ada:
+✅ Paket layanan tune-up (Stage 1–3)
+✅ Galeri build & sesi dyno
+✅ Online shop sparepart racing
+✅ Checkout + integrasi pembayaran
+✅ Bilingual Indonesia & English
+✅ Mobile-friendly
+
+🛠 Tech stack yang saya pakai:
+
+Frontend
+• Next.js 16 (App Router)
+• React 19 + TypeScript
+• Tailwind CSS v4
+• Custom i18n (ID/EN)
+• React Context (cart & locale)
+
+Backend
+• Next.js API Routes (serverless)
+• Integrasi payment gateway Pakasir
+• Kalkulasi ongkir (JNE, J&T, dll)
+• Data produk, layanan & lokasi
+
+Masih dalam proses belajar — tapi saya bangga bisa deliver project real untuk bisnis lokal, bukan tutorial hello world.
+
+Kalau kamu punya UMKM, bengkel, atau brand yang butuh website modern — DM ya, open for project 🙌
+
+#belajarcoding #webdeveloper #nextjs #react #tailwindcss #jogja #website #portfolioweb #matic #racing
+
+
+═══════════════════════════════════════
+CAPTION — VERSI THREAD (beberapa post)
+═══════════════════════════════════════
+
+── POST 1 (foto: 01-homepage-hero) ──
+
+Jujur: saya baru belajar coding.
+
+Tapi project pertama saya sudah jadi website bengkel racing beneran 🏁
+
+Swipe → lihat hasilnya 👉
+
+#belajarcoding #webdeveloper #jogja
+
+
+── POST 2 (foto: 02-services-tuneup) ──
+
+Website ini buat M26 Racing Jogja — bengkel tune-up matic di Sleman, Yogyakarta.
+
+Fokus utamanya:
+→ Paket tune-up Stage 1–3 + harga
+→ Galeri dyno & build motor
+→ Shop sparepart racing
+→ Lokasi workshop + Maps
+
+
+── POST 3 (foto: 03-dyno + 04-gallery) ──
+
+Tech stack yang dipakai:
+
+Frontend: Next.js 16, React, TypeScript, Tailwind CSS
+Backend: Next.js API Routes + Pakasir payment
+Fitur: cart, checkout, ongkir, bilingual ID/EN
+
+Semua dibangun sambil belajar — dari nol sampai bisa deploy.
+
+
+── POST 4 (foto: 05-shop) ──
+
+Kalau kamu punya bisnis lokal / UMKM / bengkel yang butuh website seperti ini — saya open for project.
+
+DM for details 📩
+
+(Live preview link → reply di bawah)
+
+
+── REPLY (setelah deploy Vercel) ──
+
+🔗 Live preview:
+[isi link vercel kamu di sini]
+
+Feedback & saran welcome!

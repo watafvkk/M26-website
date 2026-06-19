@@ -1,0 +1,59 @@
+{
+  "branding": {
+    "siteName": "M26 Racing Jogja",
+    "shortName": "M26",
+    "taglineId": "Racing Performance",
+    "taglineEn": "Racing Performance",
+    "aboutId": "M26 Racing Jogja — bengkel motor modifikasi dan performa balap yang berlokasi di Yogyakarta. Kami melayani berbagai jenis motor, mulai dari bore up, porting flow, remap CDI/ECU, paketan mesin hingga pemesanan sparepart.",
+    "aboutEn": "M26 Racing Jogja is a motorcycle modification and racing performance workshop based in Yogyakarta. We service all types of motorcycles — from bore up, porting flow, CDI/ECU remap, engine packages, to spare parts orders."
+  },
+  "paymentMethods": [
+    {
+      "id": "qris",
+      "label": "QRIS",
+      "desc": "GoPay, OVO, Dana, ShopeePay",
+      "enabled": true
+    },
+    {
+      "id": "bni_va",
+      "label": "BNI VA",
+      "desc": "Virtual Account BNI",
+      "enabled": true
+    },
+    {
+      "id": "bri_va",
+      "label": "BRI VA",
+      "desc": "Virtual Account BRI",
+      "enabled": true
+    },
+    {
+      "id": "mandiri_va",
+      "label": "Mandiri VA",
+      "desc": "Virtual Account Mandiri",
+      "enabled": true
+    }
+  ],
+  "couriers": [
+    {
+      "id": "jne",
+      "label": "JNE",
+      "enabled": true
+    },
+    {
+      "id": "jnt",
+      "label": "J&T Express",
+      "enabled": true
+    },
+    {
+      "id": "gosend",
+      "label": "GoSend",
+      "enabled": true
+    },
+    {
+      "id": "grab",
+      "label": "GrabExpress",
+      "enabled": true
+    }
+  ],
+  "promos": []
+}

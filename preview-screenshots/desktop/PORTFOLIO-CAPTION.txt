@@ -1,0 +1,63 @@
+═══════════════════════════════════════
+CAPTION SINGKAT — THREADS (pilih salah satu)
+═══════════════════════════════════════
+
+── VERSI 1 · ~480 karakter (recommended) ──
+
+Portfolio 🏁 M26 Racing Jogja
+
+Website bengkel tune-up matic Jogja — project tim.
+Saya: frontend design + WhatsApp AI automation.
+
+✅ Tune-up packages · dyno/build gallery · shop · checkout · ID/EN
+
+🤖 WA: FAQ → AI (ChatGPT). Pertanyaan teknis mesin → handover admin.
+Trigger: Fonnte
+
+Stack: Next.js · React · TS · Tailwind · Pakasir
+
+Belum final — nunggu data client. Open for project, DM 📩
+
+#portfolioweb #nextjs #automation #jogja
+
+
+── VERSI 2 · ~280 karakter (paling ringkas) ──
+
+Portfolio — M26 Racing Jogja 🏁
+
+Frontend + WA automation (Fonnte + ChatGPT).
+FAQ auto-reply · pertanyaan teknis → admin.
+
+Next.js · Tailwind · shop + checkout · bilingual
+
+Project tim · belum final launch.
+Open for project → DM
+
+#webdeveloper #nextjs #jogja
+
+
+── VERSI 3 · ~350 karakter (balance) ──
+
+Portfolio drop 🏁
+
+M26 Racing Jogja — website bengkel tune-up matic (Jogja).
+
+Peran saya:
+• UI/frontend
+• WA AI: FAQ otomatis, teknis → admin (Fonnte + ChatGPT)
+
+Next.js · Tailwind · shop · Pakasir · ID/EN
+
+Project tim · nunggu data client.
+DM for similar project 📩
+
+#portfolioweb #automation
+
+
+── REPLY (link preview) ──
+
+🔗 Preview: [link vercel]
+
+── HASHTAG minimal (tambah di akhir jika masih ada slot) ──
+
+#nextjs #webdeveloper #jogja

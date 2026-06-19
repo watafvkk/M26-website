@@ -1,0 +1,207 @@
+[
+  {
+    "id": "1",
+    "slug": "roller-racing-8gr",
+    "name": "Roller Racing 8gr Set",
+    "brand": "Dr.Pulley",
+    "category": "cvt",
+    "price": 185000,
+    "originalPrice": 220000,
+    "description": "Roller racing grade competition untuk respons throttle lebih agresif. Cocok untuk setup harian track day.",
+    "specs": [
+      "Berat 8gr",
+      "Material PU premium",
+      "Set 6 pcs"
+    ],
+    "stock": 24,
+    "badge": "Best Seller",
+    "compatible": [
+      "Honda Vario 125",
+      "Yamaha NMAX",
+      "Yamaha Aerox"
+    ],
+    "image": "/images/products/roller.jpg"
+  },
+  {
+    "id": "2",
+    "slug": "v-belt-racing-pro",
+    "name": "V-Belt Racing Pro",
+    "brand": "Malossi",
+    "category": "cvt",
+    "price": 320000,
+    "description": "V-belt high tension untuk transfer power maksimal. Tahan panas ekstrim saat full throttle.",
+    "specs": [
+      "Reinforced Kevlar",
+      "Heat resistant",
+      "Track tested"
+    ],
+    "stock": 12,
+    "badge": "Pro Choice",
+    "compatible": [
+      "Honda PCX 160",
+      "Yamaha NMAX",
+      "Yamaha XMAX"
+    ],
+    "image": "/images/products/vbelt.jpg"
+  },
+  {
+    "id": "3",
+    "slug": "karbu-pe28-racing",
+    "name": "Karburator PE28 Racing",
+    "brand": "Keihin Style",
+    "category": "karburator",
+    "price": 890000,
+    "description": "Karburator flat slide untuk setup big bore. Sudah include jetting dasar untuk motor 150–160cc.",
+    "specs": [
+      "Venturi 28mm",
+      "Flat slide",
+      "Include main jet"
+    ],
+    "stock": 6,
+    "compatible": [
+      "Honda Beat FI",
+      "Yamaha Mio",
+      "Custom 150cc"
+    ],
+    "image": "/images/products/karbu.jpg"
+  },
+  {
+    "id": "4",
+    "slug": "cdi-racing-advance",
+    "name": "CDI Racing Adjustable",
+    "brand": "Rextor",
+    "category": "pembakaran",
+    "price": 450000,
+    "description": "CDI programmable dengan advance timing adjustable. Unlock rpm limiter untuk setup balap.",
+    "specs": [
+      "5 map preset",
+      "Advance ±8°",
+      "Plug & play"
+    ],
+    "stock": 15,
+    "badge": "Hot",
+    "compatible": [
+      "Honda Vario 150",
+      "Yamaha Aerox 155"
+    ],
+    "image": "/images/products/cdi.jpg"
+  },
+  {
+    "id": "5",
+    "slug": "busi-iridium-ngk",
+    "name": "Busi Iridium NGK Racing",
+    "brand": "NGK",
+    "category": "pembakaran",
+    "price": 95000,
+    "description": "Busi iridium untuk pembakaran lebih stabil di high RPM. Wajib untuk motor tune-up.",
+    "specs": [
+      "Heat range 9",
+      "Iridium tip",
+      "1 pcs"
+    ],
+    "stock": 40,
+    "compatible": [
+      "Universal 10mm thread"
+    ],
+    "image": "/images/products/busi.jpg"
+  },
+  {
+    "id": "6",
+    "slug": "knalpot-racing-underseat",
+    "name": "Knalpot Racing Underseat",
+    "brand": "R9",
+    "category": "knalpot",
+    "price": 1250000,
+    "description": "Knalpot full system underseat dengan suara agresif tapi tetap street legal. Material stainless 304.",
+    "specs": [
+      "Stainless 304",
+      "Include gasket",
+      "DB killer included"
+    ],
+    "stock": 4,
+    "badge": "Limited",
+    "compatible": [
+      "Yamaha NMAX V2",
+      "Yamaha Aerox"
+    ],
+    "image": "/images/products/knalpot.jpg"
+  },
+  {
+    "id": "7",
+    "slug": "oli-mesin-racing-1l",
+    "name": "Oli Mesin Racing 1L",
+    "brand": "Motul Scooter",
+    "category": "oli",
+    "price": 135000,
+    "description": "Oli fully synthetic untuk mesin high compression. Proteksi maksimal saat track day.",
+    "specs": [
+      "10W-40",
+      "Fully synthetic",
+      "1 liter"
+    ],
+    "stock": 30,
+    "compatible": [
+      "Semua motor matic"
+    ],
+    "image": "/images/products/oli.jpg"
+  },
+  {
+    "id": "8",
+    "slug": "spring-clutch-racing",
+    "name": "Per Kopling Racing 1500rpm",
+    "brand": "Takegawa",
+    "category": "cvt",
+    "price": 275000,
+    "description": "Per kopling racing 1500rpm untuk lock-up lebih cepat. Respons akselerasi langsung terasa.",
+    "specs": [
+      "1500rpm lock",
+      "Set 3 pcs",
+      "Chrome silicon"
+    ],
+    "stock": 18,
+    "compatible": [
+      "Honda Vario",
+      "Yamaha Mio",
+      "Suzuki Address"
+    ],
+    "image": "/images/products/kopling.jpg"
+  },
+  {
+    "id": "9",
+    "slug": "filter-udara-racing",
+    "name": "Filter Udara Racing Cone",
+    "brand": "K&N Style",
+    "category": "aksesoris",
+    "price": 165000,
+    "description": "Filter udara high flow untuk intake lebih besar. Pairing sempurna dengan karbu racing.",
+    "specs": [
+      "Washable",
+      "High flow mesh",
+      "Include adapter"
+    ],
+    "stock": 20,
+    "compatible": [
+      "Universal cone 48mm"
+    ],
+    "image": "/images/products/filter.jpg"
+  },
+  {
+    "id": "10",
+    "slug": "handle-rem-racing",
+    "name": "Handle Rem Racing CNC",
+    "brand": "Racing Boy",
+    "category": "aksesoris",
+    "price": 285000,
+    "description": "Master rem CNC adjustable untuk feel rem lebih presisi. Look premium di cockpit motor.",
+    "specs": [
+      "CNC aluminium",
+      "6 posisi",
+      "Include bracket"
+    ],
+    "stock": 10,
+    "compatible": [
+      "Universal matic"
+    ],
+    "image": "/images/products/handle.jpg"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "dyno-1",
+    "section": "dyno",
+    "title": "Dyno Lab M26 Racing",
+    "subtitle": "Sesi pengujian di roller dyno — monitor power curve real-time",
+    "image": "/images/gallery/dyno-lab.png",
+    "tag": "SportDyno Lab",
+    "specs": "Cooling fan · exhaust duct · HP/Torque monitor"
+  },
+  {
+    "id": "dyno-2",
+    "section": "dyno",
+    "title": "Live Tuning Session",
+    "subtitle": "Fine-tuning jetting & mapping langsung dari software dyno",
+    "image": "/images/gallery/dyno-tuning.png",
+    "tag": "On-Site Tuning",
+    "specs": "SportDyno software · sensor engine live"
+  },
+  {
+    "id": "dyno-3",
+    "section": "dyno",
+    "title": "Honda Vario — Dyno Pull",
+    "subtitle": "Grafik horsepower & torque — 4 run terverifikasi",
+    "image": "/images/gallery/dyno-graph-speed.png",
+    "tag": "20.9 HP Peak",
+    "specs": "SportDyno 4.1 · speed-based pull"
+  },
+  {
+    "id": "dyno-4",
+    "section": "dyno",
+    "title": "Honda Vario AB 3920",
+    "subtitle": "Power curve vs RPM — 5 sesi pull dyno",
+    "image": "/images/gallery/dyno-graph-rpm.png",
+    "tag": "15.2 HP @ Wheel",
+    "specs": "5x pull · 129 km/h top speed"
+  },
+  {
+    "id": "build-m26-1",
+    "section": "build",
+    "title": "Drag Bike Build — M26 Garage",
+    "subtitle": "Tim M26 Garage mengerjakan setup drag bike custom di workshop",
+    "image": "/images/gallery/build-drag-m26.png",
+    "tag": "M26 Garage",
+    "specs": "Custom frame · racing exhaust · full setup"
+  },
+  {
+    "id": "build-m26-2",
+    "section": "build",
+    "title": "Sesi Dyno Live",
+    "subtitle": "Pengujian motor di roller dyno — monitor HP & torque real-time",
+    "image": "/images/gallery/build-dyno-session.png",
+    "tag": "Dyno Session",
+    "specs": "SportDyno monitor · cooling fan · exhaust duct"
+  },
+  {
+    "id": "build-m26-3",
+    "section": "build",
+    "title": "Honda Vario — CVT Tune-Up",
+    "subtitle": "Setup CVT & transmisi di ruang dyno M26 Racing",
+    "image": "/images/gallery/build-vario-cvt.png",
+    "tag": "CVT Tune-Up",
+    "specs": "Vario eSP+ · pulley setup · shock KTC"
+  },
+  {
+    "id": "build-m26-4",
+    "section": "build",
+    "title": "Precision Engine Work",
+    "subtitle": "Pengerjaan mesin presisi dengan dial indicator",
+    "image": "/images/gallery/build-engine-precision.png",
+    "tag": "Race Build",
+    "specs": "Dial indicator · valve timing · engine blueprint"
+  },
+  {
+    "id": "build-m26-5",
+    "section": "build",
+    "title": "Engine Rebuild",
+    "subtitle": "Rebuild mesin & assembly velg racing purple",
+    "image": "/images/gallery/build-engine-purple.png",
+    "tag": "Engine Build",
+    "specs": "Rear assembly · custom rim · full teardown"
+  }
+]

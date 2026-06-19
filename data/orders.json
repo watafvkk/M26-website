@@ -1,0 +1,646 @@
+[
+  {
+    "id": "ord-001",
+    "orderNumber": "TJ-M3K8F2-A1BC",
+    "status": "ready_to_ship",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "Rizky Pratama",
+      "phone": "081234567890",
+      "addressLine1": "Jl. Magelang KM 5 No. 12",
+      "addressLine2": "RT 03 RW 02",
+      "cityCode": "34.71",
+      "cityName": "Kota Yogyakarta",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Magelang KM 5 No. 12, RT 03 RW 02, Kota Yogyakarta, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-reg",
+      "courierName": "JNE",
+      "serviceName": "REG",
+      "estimate": "1–2 hari",
+      "price": 10000
+    },
+    "items": [
+      {
+        "id": "1",
+        "name": "Roller Racing 8gr Set",
+        "quantity": 2,
+        "price": 185000
+      },
+      {
+        "id": "4",
+        "name": "CDI Racing Adjustable",
+        "quantity": 1,
+        "price": 450000
+      }
+    ],
+    "subtotal": 820000,
+    "shippingCost": 10000,
+    "total": 830000,
+    "weightGrams": 800,
+    "resiNumber": "JNE8920345678901",
+    "trackingNumber": "JNE8920345678901",
+    "paidAt": "2026-06-18T07:30:00.000Z",
+    "createdAt": "2026-06-18T06:30:00.000Z",
+    "updatedAt": "2026-06-19T02:30:00.000Z"
+  },
+  {
+    "id": "ord-002",
+    "orderNumber": "TJ-M3J9D1-X2YZ",
+    "status": "paid",
+    "paymentMethod": "bri_va",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "Dimas Aditya",
+      "phone": "085812345678",
+      "addressLine1": "Perumahan Green Hills Blok C7",
+      "cityCode": "32.73",
+      "cityName": "Kota Bandung",
+      "provinceCode": "32",
+      "fullAddress": "Perumahan Green Hills Blok C7, Kota Bandung, Jawa Barat"
+    },
+    "shipping": {
+      "courierId": "jnt",
+      "serviceId": "jnt-reg",
+      "courierName": "J&T Express",
+      "serviceName": "EZ",
+      "estimate": "2–3 hari",
+      "price": 18000
+    },
+    "items": [
+      {
+        "id": "6",
+        "name": "Knalpot Racing Underseat",
+        "quantity": 1,
+        "price": 1250000
+      }
+    ],
+    "subtotal": 1250000,
+    "shippingCost": 18000,
+    "total": 1268000,
+    "weightGrams": 3200,
+    "paidAt": "2026-06-19T04:30:00.000Z",
+    "createdAt": "2026-06-19T03:30:00.000Z",
+    "updatedAt": "2026-06-19T04:30:00.000Z"
+  },
+  {
+    "id": "ord-003",
+    "orderNumber": "TJ-M3H7C0-P9QR",
+    "status": "shipped",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "Fajar Nugroho",
+      "phone": "087811223344",
+      "addressLine1": "Jl. Sudirman No. 45",
+      "cityCode": "31.71",
+      "cityName": "Kota Jakarta Pusat",
+      "provinceCode": "31",
+      "fullAddress": "Jl. Sudirman No. 45, Kota Jakarta Pusat, DKI Jakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-yes",
+      "courierName": "JNE",
+      "serviceName": "YES",
+      "estimate": "1–2 hari",
+      "price": 32000
+    },
+    "items": [
+      {
+        "id": "2",
+        "name": "V-Belt Racing Pro",
+        "quantity": 1,
+        "price": 320000
+      },
+      {
+        "id": "5",
+        "name": "Busi Iridium NGK Racing",
+        "quantity": 4,
+        "price": 95000
+      }
+    ],
+    "subtotal": 700000,
+    "shippingCost": 32000,
+    "total": 732000,
+    "weightGrams": 650,
+    "resiNumber": "JNE8920345678902",
+    "trackingNumber": "JNE8920345678902",
+    "paidAt": "2026-06-16T09:30:00.000Z",
+    "shippedAt": "2026-06-17T03:30:00.000Z",
+    "createdAt": "2026-06-16T08:30:00.000Z",
+    "updatedAt": "2026-06-17T03:30:00.000Z"
+  },
+  {
+    "id": "ord-004",
+    "orderNumber": "TJ-M3G6B9-M4ST",
+    "status": "pending_payment",
+    "paymentMethod": "mandiri_va",
+    "paymentStatus": "pending",
+    "customer": {
+      "name": "Budi Santoso",
+      "phone": "081298765432",
+      "addressLine1": "Jl. Malioboro No. 88",
+      "cityCode": "34.71",
+      "cityName": "Kota Yogyakarta",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Malioboro No. 88, Kota Yogyakarta, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "gosend",
+      "serviceId": "gosend-instant",
+      "courierName": "GoSend",
+      "serviceName": "Instant",
+      "estimate": "Same day",
+      "price": 25000
+    },
+    "items": [
+      {
+        "id": "3",
+        "name": "Karburator PE28 Racing",
+        "quantity": 1,
+        "price": 890000
+      }
+    ],
+    "subtotal": 890000,
+    "shippingCost": 25000,
+    "total": 915000,
+    "weightGrams": 1200,
+    "createdAt": "2026-06-19T01:30:00.000Z",
+    "updatedAt": "2026-06-19T01:30:00.000Z"
+  },
+  {
+    "id": "ord-005",
+    "orderNumber": "TJ-M3F5A8-K7UV",
+    "status": "delivered",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "Ahmad Hidayat",
+      "phone": "082133445566",
+      "addressLine1": "Jl. Raya Ngemplak No. 3",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Raya Ngemplak No. 3, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-reg",
+      "courierName": "JNE",
+      "serviceName": "REG",
+      "estimate": "1 hari",
+      "price": 10000
+    },
+    "items": [
+      {
+        "id": "1",
+        "name": "Roller Racing 8gr Set",
+        "quantity": 1,
+        "price": 185000
+      }
+    ],
+    "subtotal": 185000,
+    "shippingCost": 10000,
+    "total": 195000,
+    "weightGrams": 400,
+    "resiNumber": "JNE8920345678899",
+    "trackingNumber": "JNE8920345678899",
+    "paidAt": "2026-06-12T05:30:00.000Z",
+    "shippedAt": "2026-06-13T02:30:00.000Z",
+    "createdAt": "2026-06-12T04:30:00.000Z",
+    "updatedAt": "2026-06-19T08:05:13.716Z",
+    "autoCompletedAt": "2026-06-19T08:05:13.716Z"
+  },
+  {
+    "id": "ord-006",
+    "orderNumber": "TJ-M3E4Z7-N2WX",
+    "status": "ready_to_ship",
+    "paymentMethod": "bni_va",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "Eko Wijaya",
+      "phone": "081567890123",
+      "addressLine1": "Komplek Permata Indah A-12",
+      "cityCode": "33.22",
+      "cityName": "Kab. Bantul",
+      "provinceCode": "34",
+      "fullAddress": "Komplek Permata Indah A-12, Kab. Bantul, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jnt",
+      "serviceId": "jnt-reg",
+      "courierName": "J&T Express",
+      "serviceName": "EZ",
+      "estimate": "1–2 hari",
+      "price": 9000
+    },
+    "items": [
+      {
+        "id": "7",
+        "name": "Oli Mesin Racing 1L",
+        "quantity": 2,
+        "price": 135000
+      },
+      {
+        "id": "8",
+        "name": "Per Kopling Racing 1500rpm",
+        "quantity": 1,
+        "price": 275000
+      }
+    ],
+    "subtotal": 545000,
+    "shippingCost": 9000,
+    "total": 554000,
+    "weightGrams": 2100,
+    "paidAt": "2026-06-19T08:30:00.000Z",
+    "createdAt": "2026-06-19T07:30:00.000Z",
+    "updatedAt": "2026-06-19T05:38:56.085Z",
+    "resiNumber": "JT4295658693E4Z7N2WX",
+    "trackingNumber": "JT4295658693E4Z7N2WX"
+  },
+  {
+    "id": "ord-007",
+    "orderNumber": "TJ-M3D3Y6-ADM1",
+    "userId": "usr-1781854989257",
+    "status": "delivered",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-reg",
+      "courierName": "JNE",
+      "serviceName": "REG",
+      "estimate": "1 hari",
+      "price": 10000
+    },
+    "items": [
+      {
+        "id": "1",
+        "name": "Roller Racing 8gr Set",
+        "quantity": 1,
+        "price": 185000
+      },
+      {
+        "id": "5",
+        "name": "Busi Iridium NGK Racing",
+        "quantity": 2,
+        "price": 95000
+      }
+    ],
+    "subtotal": 375000,
+    "shippingCost": 10000,
+    "total": 385000,
+    "weightGrams": 500,
+    "resiNumber": "JNE8920345678801",
+    "trackingNumber": "JNE8920345678801",
+    "paidAt": "2026-06-05T08:00:00.000Z",
+    "shippedAt": "2026-06-06T04:00:00.000Z",
+    "receivedConfirmedAt": "2026-06-08T10:30:00.000Z",
+    "createdAt": "2026-06-05T07:00:00.000Z",
+    "updatedAt": "2026-06-08T10:30:00.000Z"
+  },
+  {
+    "id": "ord-008",
+    "orderNumber": "TJ-M3C2X5-ADM2",
+    "userId": "usr-1781854989257",
+    "status": "delivered",
+    "paymentMethod": "bri_va",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jnt",
+      "serviceId": "jnt-reg",
+      "courierName": "J&T Express",
+      "serviceName": "EZ",
+      "estimate": "1–2 hari",
+      "price": 12000
+    },
+    "items": [
+      {
+        "id": "2",
+        "name": "V-Belt Racing Pro",
+        "quantity": 1,
+        "price": 320000
+      }
+    ],
+    "subtotal": 320000,
+    "shippingCost": 12000,
+    "total": 332000,
+    "weightGrams": 350,
+    "resiNumber": "JT4295658693ADM2X5",
+    "trackingNumber": "JT4295658693ADM2X5",
+    "paidAt": "2026-06-14T09:00:00.000Z",
+    "shippedAt": "2026-06-15T06:00:00.000Z",
+    "createdAt": "2026-06-14T08:00:00.000Z",
+    "updatedAt": "2026-06-19T08:05:13.716Z",
+    "autoCompletedAt": "2026-06-19T08:05:13.716Z"
+  },
+  {
+    "id": "ord-009",
+    "orderNumber": "TJ-M3B1W4-ADM3",
+    "userId": "usr-1781854989257",
+    "status": "delivered",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-reg",
+      "courierName": "JNE",
+      "serviceName": "REG",
+      "estimate": "1 hari",
+      "price": 10000
+    },
+    "items": [
+      {
+        "id": "7",
+        "name": "Oli Mesin Racing 1L",
+        "quantity": 2,
+        "price": 135000
+      }
+    ],
+    "subtotal": 270000,
+    "shippingCost": 10000,
+    "total": 280000,
+    "weightGrams": 1800,
+    "resiNumber": "JNE8920345678803",
+    "trackingNumber": "JNE8920345678803",
+    "paidAt": "2026-06-15T11:00:00.000Z",
+    "shippedAt": "2026-06-16T05:00:00.000Z",
+    "createdAt": "2026-06-15T10:00:00.000Z",
+    "updatedAt": "2026-06-19T08:05:13.716Z",
+    "autoCompletedAt": "2026-06-19T08:05:13.716Z"
+  },
+  {
+    "id": "ord-010",
+    "orderNumber": "TJ-M3A0V3-ADM4",
+    "userId": "usr-1781854989257",
+    "status": "delivered",
+    "paymentMethod": "mandiri_va",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "gosend",
+      "serviceId": "gosend-instant",
+      "courierName": "GoSend",
+      "serviceName": "Instant",
+      "estimate": "Same day",
+      "price": 18000
+    },
+    "items": [
+      {
+        "id": "4",
+        "name": "CDI Racing Adjustable",
+        "quantity": 1,
+        "price": 450000
+      }
+    ],
+    "subtotal": 450000,
+    "shippingCost": 18000,
+    "total": 468000,
+    "weightGrams": 600,
+    "resiNumber": "GS8920345678804",
+    "trackingNumber": "GS8920345678804",
+    "kiriminAjaMode": "instant",
+    "paidAt": "2026-06-16T13:00:00.000Z",
+    "shippedAt": "2026-06-16T15:00:00.000Z",
+    "createdAt": "2026-06-16T12:00:00.000Z",
+    "updatedAt": "2026-06-19T08:38:19.008Z",
+    "buyerReturnRefund": {
+      "status": "approved_exchange",
+      "reason": "barang yang diterima rusak",
+      "termsAccepted": true,
+      "attachments": {
+        "files": [
+          {
+            "url": "/uploads/returns/usr-1781854989257-1781857626890-wwx06l.mp4",
+            "fileName": "Night_assault_Batavia_wall_1628_202606162231.mp4",
+            "kind": "video"
+          },
+          {
+            "url": "/uploads/returns/usr-1781854989257-1781857648105-fa6ila.png",
+            "fileName": "Screenshot 19_06_2026 0022.png",
+            "kind": "image"
+          }
+        ]
+      },
+      "requestedAt": "2026-06-19T08:27:38.202Z",
+      "submissionMessage": "Pengajuan pengembalian Anda telah diterima. Tim M26 Racing Jogja akan melakukan peninjauan dengan estimasi 3 hari kerja.",
+      "resolvedAt": "2026-06-19T08:38:19.004Z",
+      "exchangePickup": {
+        "resiNumber": "RTN597008V3ADM4",
+        "trackingNumber": "RTN597008V3ADM4",
+        "kiriminAjaPickupNumber": "EPR-520988410",
+        "kiriminAjaPickupScheduled": "2026-06-20T03:00:00.000Z",
+        "kiriminAjaStatus": "Pickup return dijadwalkan ke alamat pembeli — simulasi KiriminAja",
+        "pickupAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta",
+        "courierId": "gosend",
+        "courierName": "GoSend",
+        "serviceName": "Instant",
+        "shippingCost": 18000,
+        "costBearer": "seller",
+        "createdAt": "2026-06-19T08:38:19.005Z"
+      }
+    },
+    "buyerNotifications": [
+      {
+        "id": "ntf-1781858299007",
+        "type": "return_approved_exchange",
+        "message": "Penukaran barang pesanan TJ-M3A0V3-ADM4 disetujui. Resi pickup return: RTN597008V3ADM4. Kurir GoSend dijadwalkan pickup ke alamat Anda (Sab, 20 Jun 2026, 10.00). Biaya ongkir pickup ditanggung penjual (M26 Racing Jogja).",
+        "whatsappLink": "https://wa.me/6282221075293?text=%5BM26%20Racing%20Jogja%5D%20Penukaran%20barang%20pesanan%20TJ-M3A0V3-ADM4%20DISETUJUI.%20Kurir%20akan%20pickup%20barang%20return%20ke%20alamat%20Anda.%20Resi%3A%20RTN597008V3ADM4%20%7C%20Pickup%20ID%3A%20EPR-520988410%20%7C%20Jadwal%3A%20Sab%2C%2020%20Jun%202026%2C%2010.00%20%7C%20Alamat%3A%20Jl.%20Maguwoharjo%20No.%2015%2C%20Depok%2C%20Kab.%20Sleman%2C%20Daerah%20Istimewa%20Yogyakarta.%20Ongkir%20pickup%20ditanggung%20M26%20Racing%20Jogja%20(penjual).%20Siapkan%20paket%20untuk%20diambil%20kurir.",
+        "whatsappPhone": "082221075293",
+        "createdAt": "2026-06-19T08:38:19.005Z"
+      },
+      {
+        "id": "ntf-1781857658202",
+        "type": "return_submitted",
+        "message": "Pengajuan pengembalian Anda telah diterima. Tim M26 Racing Jogja akan melakukan peninjauan dengan estimasi 3 hari kerja.",
+        "whatsappLink": "https://wa.me/6282221075293?text=%5BM26%20Racing%20Jogja%5D%20Pengajuan%20pengembalian%20pesanan%20TJ-M3A0V3-ADM4%20telah%20diterima.%20Peninjauan%20estimasi%203%20hari%20kerja.",
+        "whatsappPhone": "082221075293",
+        "createdAt": "2026-06-19T08:27:38.202Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-011",
+    "orderNumber": "TJ-M39ZU2-ADM5",
+    "userId": "usr-1781854989257",
+    "status": "shipped",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jnt",
+      "serviceId": "jnt-reg",
+      "courierName": "J&T Express",
+      "serviceName": "EZ",
+      "estimate": "1–2 hari",
+      "price": 9000
+    },
+    "items": [
+      {
+        "id": "6",
+        "name": "Knalpot Racing Underseat",
+        "quantity": 1,
+        "price": 1250000
+      },
+      {
+        "id": "8",
+        "name": "Per Kopling Racing 1500rpm",
+        "quantity": 1,
+        "price": 275000
+      }
+    ],
+    "subtotal": 1525000,
+    "shippingCost": 9000,
+    "total": 1534000,
+    "weightGrams": 3500,
+    "resiNumber": "JT4295658693ADM5ZU",
+    "trackingNumber": "JT4295658693ADM5ZU",
+    "kiriminAjaOrderId": "TJ-M39ZU2-ADM5",
+    "kiriminAjaPickupNumber": "EPR-384729105",
+    "kiriminAjaPickupScheduled": "2026-06-19T04:00:00.000Z",
+    "kiriminAjaMode": "express",
+    "kiriminAjaStatus": "Paket sudah di-pickup kurir — simulasi KiriminAja",
+    "paidAt": "2026-06-18T10:00:00.000Z",
+    "shippedAt": "2026-06-19T05:00:00.000Z",
+    "createdAt": "2026-06-18T09:00:00.000Z",
+    "updatedAt": "2026-06-19T05:30:00.000Z"
+  },
+  {
+    "id": "ord-012",
+    "orderNumber": "TJ-M38YT1-ADM6",
+    "userId": "usr-1781854989257",
+    "status": "processing",
+    "paymentMethod": "bni_va",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-yes",
+      "courierName": "JNE",
+      "serviceName": "YES",
+      "estimate": "1 hari",
+      "price": 15000
+    },
+    "items": [
+      {
+        "id": "3",
+        "name": "Karburator PE28 Racing",
+        "quantity": 1,
+        "price": 890000
+      }
+    ],
+    "subtotal": 890000,
+    "shippingCost": 15000,
+    "total": 905000,
+    "weightGrams": 1200,
+    "paidAt": "2026-06-19T06:00:00.000Z",
+    "createdAt": "2026-06-19T05:30:00.000Z",
+    "updatedAt": "2026-06-19T06:30:00.000Z"
+  },
+  {
+    "id": "ord-013",
+    "orderNumber": "TJ-M37XS0-ADM7",
+    "userId": "usr-1781854989257",
+    "status": "delivered",
+    "paymentMethod": "qris",
+    "paymentStatus": "paid",
+    "customer": {
+      "name": "admin",
+      "phone": "082221075293",
+      "addressLine1": "Jl. Maguwoharjo No. 15",
+      "addressLine2": "Depok, Sleman",
+      "cityCode": "34.04",
+      "cityName": "Kab. Sleman",
+      "provinceCode": "34",
+      "fullAddress": "Jl. Maguwoharjo No. 15, Depok, Kab. Sleman, Daerah Istimewa Yogyakarta"
+    },
+    "shipping": {
+      "courierId": "jne",
+      "serviceId": "jne-reg",
+      "courierName": "JNE",
+      "serviceName": "REG",
+      "estimate": "1 hari",
+      "price": 10000
+    },
+    "items": [
+      {
+        "id": "1",
+        "name": "Roller Racing 8gr Set",
+        "quantity": 2,
+        "price": 185000
+      }
+    ],
+    "subtotal": 370000,
+    "shippingCost": 10000,
+    "total": 380000,
+    "weightGrams": 800,
+    "resiNumber": "JNE8920345678807",
+    "trackingNumber": "JNE8920345678807",
+    "paidAt": "2026-06-10T07:00:00.000Z",
+    "shippedAt": "2026-06-11T04:00:00.000Z",
+    "receivedConfirmedAt": "2026-06-12T16:00:00.000Z",
+    "createdAt": "2026-06-10T06:00:00.000Z",
+    "updatedAt": "2026-06-12T16:00:00.000Z"
+  }
+]

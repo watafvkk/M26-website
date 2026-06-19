@@ -1,0 +1,50 @@
+📦 HANDOVER FRONTEND → BACKEND
+M26 Racing Jogja (matic-tune-jogja)
+
+✅ SUDAH SELESAI (Frontend)
+• Website pembeli: shop, cart, checkout, akun, tracking, return/refund, rating
+• Admin panel: produk, pesanan, pengembalian, gallery, laporan Excel, settings, branding, multi-staff
+• Auth terpisah: pembeli (m26_session) & admin (m26_admin_session)
+• i18n ID/EN, mobile admin, SEO dari branding CMS
+• 32 API routes siap dipakai (data masih JSON di folder data/)
+
+⚠️ MASIH SIMULASI (Backend wajib ganti)
+• Database → masih JSON file
+• Pakasir webhook → belum ada
+• Ongkir → mock zona
+• Resi KiriminAja → simulasi
+• WA notif → link wa.me saja
+• Stok → belum berkurang otomatis
+• Reset password → form langsung (belum email/SMS token)
+• Upload → lokal public/uploads/
+• Gambar → public/images/ (tim aset)
+
+🔧 TO-DO BACKEND (P0)
+1. Migrasi JSON → DB (7 file data/)
+2. Webhook Pakasir + update status paid
+3. Validasi & kurangi stok saat bayar
+4. Ongkir real (JNE/J&T/GoSend/Grab)
+5. Upload ke cloud (S3/R2)
+6. Reset password via email/SMS token
+7. API contract doc
+8. Deploy production + env
+
+📋 TO-DO BACKEND (P1)
+• KiriminAja API (resi + tracking)
+• WhatsApp & email notifikasi
+• Security (rate limit, audit log)
+
+🚀 CARA JALANKAN
+npm install → npm run dev
+Copy .env.example → .env.local (AUTH_SECRET wajib)
+
+🔑 DEMO ADMIN
+owner@m26racing.id / M26Admin2024!
+staff@m26racing.id / Staff2024!
+
+📄 DOKUMEN LENGKAP
+docs/HANDOVER-BACKEND.md (detail API, struktur folder, lifecycle order)
+README.md di root project
+
+📁 LOKASI PROJECT
+[sisipkan path repo / link drive / zip]

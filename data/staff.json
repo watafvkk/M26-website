@@ -1,0 +1,20 @@
+[
+  {
+    "id": "staff-owner-001",
+    "name": "Owner M26",
+    "email": "owner@m26racing.id",
+    "passwordHash": "583f03741dc4b1c2e8d533626fbaa4a7:caa4535a9233e1d8a845944143de1f17a2dd0cad4db816fb568e16d1a4ea18ee0670ea8b7bfe277a32d369d0c3ffd4b3fc2bace6a511336c6866b02ae8189869",
+    "role": "owner",
+    "active": true,
+    "createdAt": "2026-06-19T09:08:07.135Z"
+  },
+  {
+    "id": "staff-001",
+    "name": "Pegawai Toko",
+    "email": "staff@m26racing.id",
+    "passwordHash": "a148d556edd424fcc76a7fa9afd04d9f:193e495a2301905f9f34ab907bf801d34b7abf87903202151b77b32ff8dae927e480f2fe10d6687c3e89ae8e278dd9db7ee1a5520dfc2226d18888ab00a96452",
+    "role": "staff",
+    "active": true,
+    "createdAt": "2026-06-19T09:08:07.135Z"
+  }
+]
